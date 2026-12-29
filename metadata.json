@@ -1,0 +1,6 @@
+{
+  "name": "Vertex.RT - Motor de Estimaciones Semanales",
+  "description": "Sistema industrial para cálculo y corte de estimaciones semanales de obra y estructuras de acero por tonelada y metros cuadrados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
